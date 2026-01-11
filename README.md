@@ -23,7 +23,9 @@ It includes an interactive navigation bar that changes on scroll and works well 
 This project is created for practice and learning responsive web design.
 
 ## Author
+
 K Yuvaakash
+
 GitHub: https://github.com/yuvaakash1610
 
 Linked In: www.linkedin.com/in/yuvaakash-kannan-450751360
